@@ -4446,6 +4446,30 @@ window.ROADMAP = {
        "base": ""
       },
       {
+       "n": "735",
+       "t": "Asteroid Collision",
+       "zh": "",
+       "slug": "asteroid-collision",
+       "d": "M",
+       "st": "grad",
+       "r": [
+        false,
+        false,
+        true
+       ],
+       "ev": [
+        {
+         "date": "2026-12-03",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "陌生 Medium，只釐清碰撞規則，自己提出 stack 並寫完。撞掉棧頂時以 i-- 讓當前小行星繼續碰撞，10 萬組隨機測試與逐次碰撞模擬一致。"
+        }
+       ],
+       "star": "",
+       "hi": false,
+       "base": ""
+      },
+      {
        "n": "852",
        "t": "Peak Index in a Mountain Array",
        "zh": "",
@@ -8355,6 +8379,27 @@ window.ROADMAP = {
      "kind": "閉卷",
      "level": "獨立",
      "note": "陌生 Medium。只釐清母音和題意，自己寫出固定長度滑窗，使用者回報提交通過。C# 原檔與暴力解對拍 10 萬組全過。 12-03 整理同一解法：以左右索引計算視窗長度，改用 IsVowel 直接判斷母音。新版再與暴力解對拍 10 萬組全過。"
+    }
+   ]
+  },
+  "735": {
+   "n": "735",
+   "t": "Asteroid Collision",
+   "zh": "",
+   "slug": "asteroid-collision",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-03",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "陌生 Medium，只釐清碰撞規則，自己提出 stack 並寫完。撞掉棧頂時以 i-- 讓當前小行星繼續碰撞，10 萬組隨機測試與逐次碰撞模擬一致。"
     }
    ]
   }
