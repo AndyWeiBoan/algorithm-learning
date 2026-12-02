@@ -4632,6 +4632,30 @@ window.ROADMAP = {
        "base": ""
       },
       {
+       "n": "1456",
+       "t": "Maximum Number of Vowels in a Substring of Given Length",
+       "zh": "",
+       "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+       "d": "M",
+       "st": "grad",
+       "r": [
+        false,
+        false,
+        true
+       ],
+       "ev": [
+        {
+         "date": "2026-12-02",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "陌生 Medium。只釐清母音和題意，自己寫出固定長度滑窗，使用者回報提交通過。C# 原檔與暴力解對拍 10 萬組全過。"
+        }
+       ],
+       "star": "",
+       "hi": false,
+       "base": ""
+      },
+      {
        "n": "2352",
        "t": "Equal Row and Column Pairs",
        "zh": "",
@@ -8310,6 +8334,27 @@ window.ROADMAP = {
      "kind": "閉卷",
      "level": "獨立",
      "note": "二分換皮題（同 162），沒看過、零提示。l<r，arr[m]>arr[m+1] 時 r=m 保留 mid、否則 l=m+1，回 l。一次就對，fuzz 30 萬筆 0 mismatch。"
+    }
+   ]
+  },
+  "1456": {
+   "n": "1456",
+   "t": "Maximum Number of Vowels in a Substring of Given Length",
+   "zh": "",
+   "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-02",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "陌生 Medium。只釐清母音和題意，自己寫出固定長度滑窗，使用者回報提交通過。C# 原檔與暴力解對拍 10 萬組全過。"
     }
    ]
   }
