@@ -185,16 +185,23 @@ window.ROADMAP = {
        "zh": "",
        "slug": "max-consecutive-ones-iii",
        "star": "",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": false,
        "base": "",
        "r": [
         false,
         true,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-03",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "Sliding Window 題庫。只解釋題意，零提示。for 擴張右界；遇到 0 且額度用完時 while 收左界（左界跨過 0 才還額度），再扣額度、算長度。我把 C# 原檔照原樣改成 Python，跑 30 萬組暴力對拍和 10^5 長度大陣列，全部通過。"
+        }
+       ]
       },
       {
        "n": "904",
@@ -8414,6 +8421,27 @@ window.ROADMAP = {
      "note": "陌生 Medium，只釐清碰撞規則，自己提出 stack 並寫完。撞掉棧頂時以 i-- 讓當前小行星繼續碰撞，10 萬組隨機測試與逐次碰撞模擬一致。"
     }
    ]
+  },
+  "1004": {
+   "n": "1004",
+   "t": "Max Consecutive Ones III",
+   "zh": "",
+   "slug": "max-consecutive-ones-iii",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    true,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-03",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "Sliding Window 題庫。只解釋題意，零提示。for 擴張右界；遇到 0 且額度用完時 while 收左界（左界跨過 0 才還額度），再扣額度、算長度。我把 C# 原檔照原樣改成 Python，跑 30 萬組暴力對拍和 10^5 長度大陣列，全部通過。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -9696,11 +9724,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "max-consecutive-ones-iii",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      false,
      true,
-     false
+     true
     ],
     "skip": ""
    },
