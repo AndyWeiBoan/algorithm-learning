@@ -216,16 +216,23 @@ window.ROADMAP = {
        "zh": "",
        "slug": "fruit-into-baskets",
        "star": "",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": false,
        "base": "",
        "r": [
         false,
         true,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-04",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "自己提出按種類計數，注意到題目要求連續。初版用集合，AI 回報反例時，使用者表示已知道該問題。自行完成字典計數版，舊失敗案例回傳 5，10 萬組隨機測試與暴力解一致。"
+        }
+       ]
       },
       {
        "n": "438",
@@ -8470,6 +8477,27 @@ window.ROADMAP = {
      "note": "Sliding Window 題庫。只解釋題意，零提示。for 擴張右界；遇到 0 且額度用完時 while 收左界（左界跨過 0 才還額度），再扣額度、算長度。我把 C# 原檔照原樣改成 Python，跑 30 萬組暴力對拍和 10^5 長度大陣列，全部通過。"
     }
    ]
+  },
+  "904": {
+   "n": "904",
+   "t": "Fruit Into Baskets",
+   "zh": "",
+   "slug": "fruit-into-baskets",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    true,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-04",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "自己提出按種類計數，注意到題目要求連續。初版用集合，AI 回報反例時，使用者表示已知道該問題。自行完成字典計數版，舊失敗案例回傳 5，10 萬組隨機測試與暴力解一致。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -9766,11 +9794,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "fruit-into-baskets",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      false,
      true,
-     false
+     true
     ],
     "skip": ""
    },
@@ -12366,5 +12394,5 @@ window.ROADMAP = {
    }
   }
  },
- "stamp": "2026-12-03"
+ "stamp": "2026-12-04"
 };
