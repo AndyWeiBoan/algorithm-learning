@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>待辦清單</title>
+<style>
+  :root { --bg:#fafafa; --fg:#222; --muted:#888; --line:#ddd; --accent:#2a7; --warn:#c50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e6e6e6; --muted:#888; --line:#333; --accent:#4c9; --warn:#f84; }
+  }
+  body { background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, "Noto Sans TC", sans-serif; max-width:640px; margin:0 auto; padding:24px 16px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .date { color:var(--muted); margin-bottom:20px; }
+  h2 { font-size:16px; margin:24px 0 8px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  ul { list-style:none; padding:0; margin:0; }
+  li { padding:6px 0; }
+  label { display:flex; gap:10px; align-items:flex-start; cursor:pointer; }
+  input { margin-top:5px; accent-color:var(--accent); }
+  input:checked + span { color:var(--muted); text-decoration:line-through; }
+  .note { color:var(--muted); font-size:14px; }
+  .late { color:var(--warn); font-size:14px; }
+  button { margin-top:24px; background:none; border:1px solid var(--line); color:var(--muted); padding:4px 10px; border-radius:6px; cursor:pointer; }
+</style>
+</head>
+<body>
+<h1>待辦清單</h1>
+<div class="date">2026-11-24（1 題重寫＋2 題沒看過的）</div>
+
+<h2>今天</h2>
+<ul>
+  <li><label><input type="checkbox" data-id="153"><span><b>153</b> Find Min in Rotated Sorted Array：閉卷重寫<br><span class="note">卡點：mid 還是候選答案時不能跳過它；只有 mid &gt; right 才能越過 mid</span></span></label></li>
+  <li><label><input type="checkbox" data-id="new1"><span>沒看過的題 #1<br><span class="note">從學過的章節混著抽；先講暴力解，再講怎麼優化</span></span></label></li>
+  <li><label><input type="checkbox" data-id="new2"><span>沒看過的題 #2</span></label></li>
+  <li><label><input type="checkbox" data-id="log"><span>每題寫完：records.json → gen_roadmap → commit → push</span></label></li>
+</ul>
+
+<h2>已過期（之後幾天消化）</h2>
+<ul>
+  <li><label><input type="checkbox" data-id="560"><span><b>560</b> Subarray Sum Equals K <span class="late">11-20</span></span></label></li>
+  <li><label><input type="checkbox" data-id="128"><span><b>128</b> Longest Consecutive Sequence <span class="late">11-22</span></span></label></li>
+  <li><label><input type="checkbox" data-id="18"><span><b>18</b> 4Sum（觀察中） <span class="late">11-17</span></span></label></li>
+  <li><label><input type="checkbox" data-id="450"><span><b>450</b> Delete Node in BST <span class="late">早就該做</span></span></label></li>
+  <li><label><input type="checkbox" data-id="106"><span><b>106</b> 中序＋後序建樹（先做 105） <span class="late">早就該做</span></span></label></li>
+  <li><label><input type="checkbox" data-id="108"><span><b>108</b> 有序陣列轉 BST <span class="late">早就該做</span></span></label></li>
+</ul>
+
+<h2>接下來</h2>
+<ul>
+  <li><label><input type="checkbox" data-id="27"><span><b>27</b> Remove Element <span class="note">11-25</span></span></label></li>
+  <li><label><input type="checkbox" data-id="33"><span><b>33</b> Search in Rotated Sorted Array <span class="note">Binary Search 測驗</span></span></label></li>
+  <li><label><input type="checkbox" data-id="981"><span><b>981</b> Time Based Key-Value Store <span class="note">Binary Search 測驗</span></span></label></li>
+  <li><label><input type="checkbox" data-id="cold"><span>本週冷測（陌生 Medium，40 分鐘）</span></label></li>
+</ul>
+
+<button id="reset">全部清除勾選</button>
+
+<script>
+  const KEY = "todo-2026-11-24";
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  const boxes = document.querySelectorAll("input[data-id]");
+  boxes.forEach(b => {
+    b.checked = !!state[b.dataset.id];
+    b.addEventListener("change", () => {
+      state[b.dataset.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    });
+  });
+  document.getElementById("reset").onclick = () => {
+    state = {};
+    boxes.forEach(b => b.checked = false);
+    try { localStorage.removeItem(KEY); } catch (e) {}
+  };
+</script>
+</body>
+</html>
