@@ -168,16 +168,23 @@ window.ROADMAP = {
        "zh": "",
        "slug": "longest-substring-without-repeating-characters",
        "star": "",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": false,
        "base": "",
        "r": [
         false,
         true,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-03",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "滑動窗口二刷，只釐清輸入可能包含哪些字元。自行用字元計數維護窗口，遇重複就縮左界。C# 原檔通過 97,656 組窮舉、10 萬組隨機對拍及 2 組長度 50,000 的邊界測試。"
+        }
+       ]
       },
       {
        "n": "1004",
@@ -8422,6 +8429,27 @@ window.ROADMAP = {
     }
    ]
   },
+  "3": {
+   "n": "3",
+   "t": "Longest Substring Without Repeating Characters",
+   "zh": "",
+   "slug": "longest-substring-without-repeating-characters",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    true,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-03",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "滑動窗口二刷，只釐清輸入可能包含哪些字元。自行用字元計數維護窗口，遇重複就縮左界。C# 原檔通過 97,656 組窮舉、10 萬組隨機對拍及 2 組長度 50,000 的邊界測試。"
+    }
+   ]
+  },
   "1004": {
    "n": "1004",
    "t": "Max Consecutive Ones III",
@@ -9710,11 +9738,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "longest-substring-without-repeating-characters",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      false,
      true,
-     false
+     true
     ],
     "skip": ""
    },
