@@ -270,16 +270,23 @@ window.ROADMAP = {
        "zh": "",
        "slug": "permutation-in-string",
        "star": "",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": false,
        "base": "",
        "r": [
         false,
         true,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-06",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "滑動窗口二刷。只釐清題意，使用者自行完成，以 26 格陣列計字母配額，遇到超額就縮左界。C# 原檔通過 43,560 組窮舉、10 萬組隨機對拍及 3 組長度上限附近的測試。"
+        }
+       ]
       },
       {
        "n": "424",
@@ -8534,6 +8541,27 @@ window.ROADMAP = {
      "note": "自己提出按種類計數，注意到題目要求連續。初版用集合，AI 回報反例時，使用者表示已知道該問題。自行完成字典計數版，舊失敗案例回傳 5，10 萬組隨機測試與暴力解一致。"
     }
    ]
+  },
+  "567": {
+   "n": "567",
+   "t": "Permutation in String",
+   "zh": "",
+   "slug": "permutation-in-string",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    true,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-06",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "滑動窗口二刷。只釐清題意，使用者自行完成，以 26 格陣列計字母配額，遇到超額就縮左界。C# 原檔通過 43,560 組窮舉、10 萬組隨機對拍及 3 組長度上限附近的測試。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -9858,11 +9886,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "permutation-in-string",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      false,
      true,
-     false
+     true
     ],
     "skip": ""
    },
