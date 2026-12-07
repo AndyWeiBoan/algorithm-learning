@@ -440,16 +440,23 @@ window.ROADMAP = {
        "zh": "移除链表元素",
        "slug": "remove-linked-list-elements",
        "star": "⭐",
-       "st": "y19",
+       "st": "grad",
        "d": "E",
        "hi": true,
        "base": "dummy head 虛擬頭節點",
        "r": [
         true,
         false,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-07",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "鏈結串列基石題閉卷重寫，本輪無解題提示。自行用虛擬頭節點跳過符合條件的下一個節點，連續刪除時保留前一個節點。C# 原檔通過 39,364 組窮舉、10 萬組隨機測試及 3 組長度 10,000 的邊界測試。"
+        }
+       ]
       },
       {
        "n": "707",
@@ -8630,6 +8637,27 @@ window.ROADMAP = {
      "note": "NeetCode Sliding Window 測驗，本輪未給解題提示。自行維護最低買入價的索引與目前最大利潤。C# 原檔通過 87,380 組窮舉、10 萬組隨機暴力對拍，以及 2 組長度 100,000 的邊界測試。"
     }
    ]
+  },
+  "203": {
+   "n": "203",
+   "t": "Remove Linked List Elements",
+   "zh": "移除链表元素",
+   "slug": "remove-linked-list-elements",
+   "d": "E",
+   "st": "grad",
+   "r": [
+    true,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-07",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "鏈結串列基石題閉卷重寫，本輪無解題提示。自行用虛擬頭節點跳過符合條件的下一個節點，連續刪除時保留前一個節點。C# 原檔通過 39,364 組窮舉、10 萬組隨機測試及 3 組長度 10,000 的邊界測試。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -10024,11 +10052,11 @@ window.ROADMAP = {
     "zh": "移除链表元素",
     "slug": "remove-linked-list-elements",
     "d": "E",
-    "st": "y19",
+    "st": "grad",
     "r": [
      true,
      false,
-     false
+     true
     ],
     "skip": ""
    },
