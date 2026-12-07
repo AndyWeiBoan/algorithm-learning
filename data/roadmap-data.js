@@ -294,7 +294,7 @@ window.ROADMAP = {
        "zh": "",
        "slug": "longest-repeating-character-replacement",
        "star": "",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": false,
        "base": "",
@@ -309,6 +309,12 @@ window.ROADMAP = {
          "kind": "練習",
          "level": "靠引導",
          "note": "六月 AC 後重寫。釐清題意後，使用者自行看出範例的兩種換法。應使用者詢問以前的做法，AI 提醒固定目標字母逐個跑滑窗，類比 1004。使用者自行寫完，略過未出現的字母。C# 原檔通過 183,656 組窮舉、隨機對拍及邊界測試。"
+        },
+        {
+         "date": "2026-12-07",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "隔天到期閉卷重寫。本輪未給解題提示。自行逐個固定已出現的目標字母跑滑窗，先納入右端字元再縮到合法。C# 原檔通過 83,652 組窮舉、10 萬組隨機對拍及 4 組範例與邊界測試。"
         }
        ]
       },
@@ -8583,7 +8589,7 @@ window.ROADMAP = {
    "zh": "",
    "slug": "longest-repeating-character-replacement",
    "d": "M",
-   "st": "y26",
+   "st": "grad",
    "r": [
     false,
     true,
@@ -8595,6 +8601,12 @@ window.ROADMAP = {
      "kind": "練習",
      "level": "靠引導",
      "note": "六月 AC 後重寫。釐清題意後，使用者自行看出範例的兩種換法。應使用者詢問以前的做法，AI 提醒固定目標字母逐個跑滑窗，類比 1004。使用者自行寫完，略過未出現的字母。C# 原檔通過 183,656 組窮舉、隨機對拍及邊界測試。"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "隔天到期閉卷重寫。本輪未給解題提示。自行逐個固定已出現的目標字母跑滑窗，先納入右端字元再縮到合法。C# 原檔通過 83,652 組窮舉、10 萬組隨機對拍及 4 組範例與邊界測試。"
     }
    ]
   },
@@ -9178,7 +9190,7 @@ window.ROADMAP = {
     "math"
    ]
   ],
-  "now": "sw",
+  "now": "ll",
   "probs": {
    "242": {
     "n": "242",
@@ -9956,7 +9968,7 @@ window.ROADMAP = {
     "zh": "",
     "slug": "longest-repeating-character-replacement",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      false,
      true,
