@@ -3138,16 +3138,23 @@ window.ROADMAP = {
        "zh": "买卖股票的最佳时机",
        "slug": "best-time-to-buy-and-sell-stock",
        "star": "⭐",
-       "st": "y19",
+       "st": "grad",
        "d": "E",
        "hi": false,
        "base": "股票狀態機 DP",
        "r": [
         true,
         false,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-07",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "NeetCode Sliding Window 測驗，本輪未給解題提示。自行維護最低買入價的索引與目前最大利潤。C# 原檔通過 87,380 組窮舉、10 萬組隨機暴力對拍，以及 2 組長度 100,000 的邊界測試。"
+        }
+       ]
       },
       {
        "n": "123",
@@ -8590,6 +8597,27 @@ window.ROADMAP = {
      "note": "六月 AC 後重寫。釐清題意後，使用者自行看出範例的兩種換法。應使用者詢問以前的做法，AI 提醒固定目標字母逐個跑滑窗，類比 1004。使用者自行寫完，略過未出現的字母。C# 原檔通過 183,656 組窮舉、隨機對拍及邊界測試。"
     }
    ]
+  },
+  "121": {
+   "n": "121",
+   "t": "Best Time to Buy and Sell Stock",
+   "zh": "买卖股票的最佳时机",
+   "slug": "best-time-to-buy-and-sell-stock",
+   "d": "E",
+   "st": "grad",
+   "r": [
+    true,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-07",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "NeetCode Sliding Window 測驗，本輪未給解題提示。自行維護最低買入價的索引與目前最大利潤。C# 原檔通過 87,380 組窮舉、10 萬組隨機暴力對拍，以及 2 組長度 100,000 的邊界測試。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -9970,11 +9998,11 @@ window.ROADMAP = {
     "zh": "买卖股票的最佳时机",
     "slug": "best-time-to-buy-and-sell-stock",
     "d": "E",
-    "st": "y19",
+    "st": "grad",
     "r": [
      true,
      false,
-     false
+     true
     ],
     "skip": ""
    },
@@ -12486,5 +12514,5 @@ window.ROADMAP = {
    }
   }
  },
- "stamp": "2026-12-06"
+ "stamp": "2026-12-07"
 };
