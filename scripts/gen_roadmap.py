@@ -67,7 +67,7 @@ ROADMAP_EDGES = [('ah', 'tp'), ('ah', 'stack'), ('tp', 'bs'), ('tp', 'sw'), ('tp
                  ('bt', 'dp1'), ('heap', 'intervals'), ('heap', 'greedy'), ('heap', 'adv'), ('graphs', 'adv'),
                  ('graphs', 'dp2'), ('dp1', 'dp2'), ('dp1', 'bit'), ('bit', 'math'), ('dp2', 'math')]
 ROADMAP_NOW = 'll'  # 現在在哪一章（換章時改這裡）
-SKIP = {'271': '付費題', '155': '使用者跳過', '901': '使用者跳過', '71': '使用者跳過'}  # Hard 另外全部跳過（使用者 11-14 定）
+SKIP = {'271': '付費題', '155': '使用者跳過', '901': '使用者跳過', '71': '使用者跳過', '707': '使用者暫跳'}  # Hard 另外全部跳過（使用者 11-14 定）
 
 
 def cache_path(name):

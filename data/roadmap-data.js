@@ -10112,7 +10112,7 @@ window.ROADMAP = {
      false,
      false
     ],
-    "skip": ""
+    "skip": "使用者暫跳"
    },
    "206": {
     "n": "206",
