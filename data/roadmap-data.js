@@ -559,14 +559,14 @@ window.ROADMAP = {
        "zh": "",
        "slug": "intersection-of-two-linked-lists",
        "star": "☆",
-       "st": "y19",
+       "st": "grad",
        "d": "E",
        "hi": false,
        "base": "",
        "r": [
         true,
         false,
-        false
+        true
        ],
        "ev": []
       },
@@ -8766,6 +8766,27 @@ window.ROADMAP = {
      "note": "鏈結串列題庫閉卷重寫，無解題提示。自行用遞迴回程從尾端計數，略過目標節點並把其餘節點接回去。完成後討論迴圈版，AI 提到雙指標間距，使用者提出快慢指標，確認起點、步數與停止位置後自行實作。兩個 C# 版本各通過 350,989 組測試，核對留下的原節點順序與尾端。"
     }
    ]
+  },
+  "160": {
+   "n": "160",
+   "t": "Intersection of Two Linked Lists",
+   "zh": "",
+   "slug": "intersection-of-two-linked-lists",
+   "d": "E",
+   "st": "grad",
+   "r": [
+    true,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-12",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "2026 第一次寫。只釐清題意（回傳節點本身、值可重複、O(1) 是 Follow-up）與 Dictionary<ListNode,…> 預設按參照取 hash。暴力 O(m·n) → 雜湊存 A 的節點、走 B 找第一個命中，自己寫完。B 的節點也加進 dict（多餘但無害）。6,480 組隨機 Y 形串列測試全過。O(1) 雙指針版還沒做。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -10230,11 +10251,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "intersection-of-two-linked-lists",
     "d": "E",
-    "st": "y19",
+    "st": "grad",
     "r": [
      true,
      false,
-     false
+     true
     ],
     "skip": ""
    },
@@ -12662,5 +12683,5 @@ window.ROADMAP = {
    }
   }
  },
- "stamp": "2026-12-11"
+ "stamp": "2026-12-12"
 };
