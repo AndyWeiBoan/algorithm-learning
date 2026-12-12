@@ -576,16 +576,23 @@ window.ROADMAP = {
        "zh": "环形链表II",
        "slug": "linked-list-cycle-ii",
        "star": "⭐",
-       "st": "y26",
+       "st": "grad",
        "d": "M",
        "hi": true,
        "base": "Floyd 判環找入口",
        "r": [
         true,
         true,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-13",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "只釐清回傳什麼（無環回 null、有環回入環第一個節點）。自己提出 Floyd：快慢指針相遇後，一個回頭、同速走到入口。bug：相遇判斷放在移動前，第一輪兩指針都在 head 直接 break，永遠回傳 head；靠反例 [1]、[1,2]（無環）和手算追蹤，改成先移動再比較。長度 0～12、所有入環位置共 91 種形狀全過。"
+        }
+       ]
       },
       {
        "n": "146",
@@ -8799,6 +8806,27 @@ window.ROADMAP = {
      "note": "2026 第一次寫。只釐清題意（回傳節點本身、值可重複、O(1) 是 Follow-up）與 Dictionary<ListNode,…> 預設按參照取 hash。暴力 O(m·n) → 雜湊存 A 的節點、走 B 找第一個命中，自己寫完。B 的節點也加進 dict（多餘但無害）。6,480 組隨機 Y 形串列測試全過。O(1) 雙指針版還沒做。"
     }
    ]
+  },
+  "142": {
+   "n": "142",
+   "t": "Linked List Cycle II",
+   "zh": "环形链表II",
+   "slug": "linked-list-cycle-ii",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    true,
+    true,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-13",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "只釐清回傳什麼（無環回 null、有環回入環第一個節點）。自己提出 Floyd：快慢指針相遇後，一個回頭、同速走到入口。bug：相遇判斷放在移動前，第一輪兩指針都在 head 直接 break，永遠回傳 head；靠反例 [1]、[1,2]（無環）和手算追蹤，改成先移動再比較。長度 0～12、所有入環位置共 91 種形狀全過。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -10277,11 +10305,11 @@ window.ROADMAP = {
     "zh": "环形链表II",
     "slug": "linked-list-cycle-ii",
     "d": "M",
-    "st": "y26",
+    "st": "grad",
     "r": [
      true,
      true,
-     false
+     true
     ],
     "skip": ""
    },
