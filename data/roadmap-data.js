@@ -3964,6 +3964,30 @@ window.ROADMAP = {
      "g": "",
      "items": [
       {
+       "n": "21",
+       "t": "Merge Two Sorted Lists",
+       "zh": "",
+       "slug": "merge-two-sorted-lists",
+       "d": "E",
+       "st": "grad",
+       "r": [
+        true,
+        false,
+        true
+       ],
+       "ev": [
+        {
+         "date": "2026-12-13",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "沒有任何提示，自己寫完。做法：選頭較小的那條當主串，把另一條的節點逐個插進主串的 prev/curr 之間；不用 dummy。使用者覺得這題對自己很難、寫得辛苦。200,000 組隨機（含空串、重複值）測試全過。"
+        }
+       ],
+       "star": "",
+       "hi": false,
+       "base": ""
+      },
+      {
        "n": "33",
        "t": "Search in Rotated Sorted Array",
        "zh": "",
@@ -5097,18 +5121,6 @@ window.ROADMAP = {
    "n": "16",
    "t": "3Sum Closest",
    "slug": "3sum-closest",
-   "st": "y19",
-   "r": [
-    true,
-    false,
-    false
-   ],
-   "ev": []
-  },
-  {
-   "n": "21",
-   "t": "Merge Two Sorted Lists",
-   "slug": "merge-two-sorted-lists",
    "st": "y19",
    "r": [
     true,
@@ -8844,6 +8856,27 @@ window.ROADMAP = {
      "note": "只釐清回傳什麼（無環回 null、有環回入環第一個節點）。自己提出 Floyd：快慢指針相遇後，一個回頭、同速走到入口。bug：相遇判斷放在移動前，第一輪兩指針都在 head 直接 break，永遠回傳 head；靠反例 [1]、[1,2]（無環）和手算追蹤，改成先移動再比較。長度 0～12、所有入環位置共 91 種形狀全過。"
     }
    ]
+  },
+  "21": {
+   "n": "21",
+   "t": "Merge Two Sorted Lists",
+   "zh": "",
+   "slug": "merge-two-sorted-lists",
+   "d": "E",
+   "st": "grad",
+   "r": [
+    true,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-13",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "沒有任何提示，自己寫完。做法：選頭較小的那條當主串，把另一條的節點逐個插進主串的 prev/curr 之間；不用 dummy。使用者覺得這題對自己很難、寫得辛苦。200,000 組隨機（含空串、重複值）測試全過。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -10365,11 +10398,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "merge-two-sorted-lists",
     "d": "E",
-    "st": "y19",
+    "st": "grad",
     "r": [
      true,
      false,
-     false
+     true
     ],
     "skip": ""
    },
