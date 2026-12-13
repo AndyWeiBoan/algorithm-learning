@@ -41,6 +41,7 @@
 - [x] ⭐ 203 Remove Linked List Elements 〔🧱基石：dummy head 虛擬頭節點〕
 - [ ] ☆ 707 Design Linked List 〔🧱基石：鏈結串列基本操作〕
 - [x] ⭐ 206 Reverse Linked List 〔🧱基石：鏈結串列反轉（三指針）〕
+- [ ] ⭐ 92 Reverse Linked List II（反轉第 left～right 段；2026-12-13 使用者要求加入）
 - [x] ⭐ 24 Swap Nodes in Pairs（閉卷重解，跨對接線 tmp.next + res 接對，O(1) 最佳解）
 - [x] ⭐ 19 Remove Nth Node From End of List（一趟雙指針間距 + dummy，O(n) 單掃；理解 dummy 原理） 〔🧱基石：快慢指針：固定間距〕
 - [ ] ☆ 面試題 02.07 Intersection of Two Linked Lists

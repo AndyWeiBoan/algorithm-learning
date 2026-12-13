@@ -506,6 +506,23 @@ window.ROADMAP = {
        ]
       },
       {
+       "n": "92",
+       "t": "Reverse Linked List II",
+       "zh": "",
+       "slug": "reverse-linked-list-ii",
+       "star": "⭐",
+       "st": "none",
+       "d": "M",
+       "hi": true,
+       "base": "",
+       "r": [
+        false,
+        false,
+        false
+       ],
+       "ev": []
+      },
+      {
        "n": "24",
        "t": "Swap Nodes in Pairs",
        "zh": "两两交换链表中的节点",
@@ -8957,6 +8974,7 @@ window.ROADMAP = {
      "203",
      "707",
      "206",
+     "92",
      "24",
      "19",
      "160",
@@ -10254,6 +10272,20 @@ window.ROADMAP = {
      false,
      true,
      true
+    ],
+    "skip": ""
+   },
+   "92": {
+    "n": "92",
+    "t": "Reverse Linked List II",
+    "zh": "",
+    "slug": "reverse-linked-list-ii",
+    "d": "M",
+    "st": "none",
+    "r": [
+     false,
+     false,
+     false
     ],
     "skip": ""
    },
