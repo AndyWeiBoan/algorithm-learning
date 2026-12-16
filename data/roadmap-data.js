@@ -511,16 +511,23 @@ window.ROADMAP = {
        "zh": "",
        "slug": "reverse-linked-list-ii",
        "star": "⭐",
-       "st": "none",
+       "st": "grad",
        "d": "M",
        "hi": true,
        "base": "",
        "r": [
         false,
         false,
-        false
+        true
        ],
-       "ev": []
+       "ev": [
+        {
+         "date": "2026-12-16",
+         "kind": "閉卷",
+         "level": "獨立",
+         "note": "只釐清題目的位置參數、範例和合法範圍，並協助設定 VS Code 偵錯。使用者自行以遞迴反轉指定區間，確認整體方向後，自行找出後置 ++ 傳入舊值的問題，改為傳入加 1 後的位置。Neovim 的 C# 原檔通過 2,600 組區間窮舉、10 萬組隨機測試與 3 組長度 500 的邊界測試，核對原節點順序與尾端。"
+        }
+       ]
       },
       {
        "n": "24",
@@ -8877,6 +8884,27 @@ window.ROADMAP = {
      "note": "沒有任何提示，自己寫完。做法：選頭較小的那條當主串，把另一條的節點逐個插進主串的 prev/curr 之間；不用 dummy。使用者覺得這題對自己很難、寫得辛苦。200,000 組隨機（含空串、重複值）測試全過。"
     }
    ]
+  },
+  "92": {
+   "n": "92",
+   "t": "Reverse Linked List II",
+   "zh": "",
+   "slug": "reverse-linked-list-ii",
+   "d": "M",
+   "st": "grad",
+   "r": [
+    false,
+    false,
+    true
+   ],
+   "ev": [
+    {
+     "date": "2026-12-16",
+     "kind": "閉卷",
+     "level": "獨立",
+     "note": "只釐清題目的位置參數、範例和合法範圍，並協助設定 VS Code 偵錯。使用者自行以遞迴反轉指定區間，確認整體方向後，自行找出後置 ++ 傳入舊值的問題，改為傳入加 1 後的位置。Neovim 的 C# 原檔通過 2,600 組區間窮舉、10 萬組隨機測試與 3 組長度 500 的邊界測試，核對原節點順序與尾端。"
+    }
+   ]
   }
  },
  "roadmap": {
@@ -10314,11 +10342,11 @@ window.ROADMAP = {
     "zh": "",
     "slug": "reverse-linked-list-ii",
     "d": "M",
-    "st": "none",
+    "st": "grad",
     "r": [
      false,
      false,
-     false
+     true
     ],
     "skip": ""
    },
@@ -12788,5 +12816,5 @@ window.ROADMAP = {
    }
   }
  },
- "stamp": "2026-12-13"
+ "stamp": "2026-12-16"
 };
