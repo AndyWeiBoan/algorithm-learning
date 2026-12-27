@@ -10430,7 +10430,7 @@ window.ROADMAP = {
      false,
      false
     ],
-    "skip": ""
+    "skip": "使用者暫跳"
    },
    "21": {
     "n": "21",
@@ -12828,5 +12828,5 @@ window.ROADMAP = {
    }
   }
  },
- "stamp": "2026-12-21"
+ "stamp": "2026-12-27"
 };
